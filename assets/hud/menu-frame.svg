@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse"><stop stop-color="#ad6b26"/><stop offset=".23" stop-color="#ffe5a0"/><stop offset=".5" stop-color="#dca84f"/><stop offset=".77" stop-color="#ffe7a1"/><stop offset="1" stop-color="#af702d"/></linearGradient>
+    <g id="corner" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 43V24Q3 19 9 19H19V9Q19 3 25 3H43M9 43V28Q9 25 13 25H25V13Q25 9 29 9H43" stroke-width="2.2"/>
+      <path d="M3 31H31V3M15 43V34H34V15H43" stroke-width="1.3"/>
+      <path d="M27 35L33 41L27 47L21 41Z" fill="#17191b" stroke-width="2"/>
+    </g>
+  </defs>
+  <path d="M23 3H177V19H197V177H181V197H23V181H3V23H19V3Z" fill="#17191b"/>
+  <path d="M32 4H168M196 32V168M168 196H32M4 168V32" stroke="url(#gold)" stroke-width="2.3"/>
+  <path d="M32 10H168M190 32V168M168 190H32M10 168V32" stroke="url(#gold)" stroke-width="1.3"/>
+  <path d="M40 22H160Q163 31 178 31V160Q169 163 169 178H40Q37 169 22 169V40Q31 37 31 22Z" stroke="#a27841" stroke-width="1.5"/>
+  <use href="#corner"/><use href="#corner" transform="translate(200 0) scale(-1 1)"/><use href="#corner" transform="translate(0 200) scale(1 -1)"/><use href="#corner" transform="translate(200 200) scale(-1 -1)"/>
+</svg>
